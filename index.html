@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>TASK.04 — To-Do Web App</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet">
+</head>
+<body>
+ 
+<div class="container">
+ 
+  <!-- HEADER -->
+  <header>
+    <div class="logo">
+      <div class="logo-badge">Task 04</div>
+      <div class="logo-title">DO<span>LIST</span></div>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="stat-num" id="stat-total">0</div><div class="stat-lbl">Total</div></div>
+      <div class="stat"><div class="stat-num" id="stat-done">0</div><div class="stat-lbl">Done</div></div>
+      <div class="stat"><div class="stat-num" id="stat-pending">0</div><div class="stat-lbl">Left</div></div>
+    </div>
+  </header>
+ 
+  <!-- ADD TASK CARD -->
+  <div class="input-card">
+    <div class="input-row">
+      <input class="input-text" id="task-input" type="text" placeholder="What needs to be done?" maxlength="120"/>
+      <input class="input-dt" id="task-dt" type="datetime-local"/>
+      <select class="select-cat" id="task-cat">
+        <option value="Personal">Personal</option>
+        <option value="Work">Work</option>
+        <option value="Study">Study</option>
+        <option value="Health">Health</option>
+        <option value="Other">Other</option>
+      </select>
+      <button class="btn-add" id="add-btn">＋ Add Task</button>
+    </div>
+  </div>
+ 
+  <!-- FILTERS -->
+  <div class="filters">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="pending">Pending</button>
+    <button class="filter-btn" data-filter="done">Completed</button>
+    <button class="filter-btn" data-filter="overdue">Overdue</button>
+    <input class="search-box" id="search-box" type="text" placeholder="🔍 Search tasks…"/>
+  </div>
+ 
+  <!-- TASK LISTS -->
+  <div id="lists-container"></div>
+ 
+  <!-- EMPTY STATE -->
+  <div class="empty-state" id="empty-state">
+    <div class="empty-icon">📋</div>
+    <div>No tasks found.<br>Add one above or change the filter.</div>
+  </div>
+ 
+</div>
+ 
+<!-- TOAST -->
+<div id="toast"></div>
+ 
+<footer>SkillCraft Technology · Task 04</footer>
+ 
+<script src="script.js">
+</script>
+</body>
+</html>
+ 
